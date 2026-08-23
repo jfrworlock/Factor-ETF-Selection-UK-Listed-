@@ -4,7 +4,7 @@
 Factor ETFs and leveraged ETPs listed on the London Stock Exchange.
 
 ## Summary
-A systematic factor-rotation framework for ranking factor ETFs and leveraged ETPs according to relative trend strength. The output is a selection of ETFs and/or ETPs that are currently outperforming the benchmark (if any).
+A systematic factor rotation framework for ranking factor ETFs and leveraged ETPs according to relative trend strength. The output is a selection of ETFs and/or ETPs that are currently outperforming the benchmark (if any).
 
 The model first determines the prevailing regional regime across the US, Developed and Emerging Markets, dynamically selecting the strongest region as the benchmark against which the wider investment universe is assessed.
 
